@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="自己紹介ページ / Personal Introduction Page" />
+  <title>Portfolio | 神谷 聡</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome (icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ========= HEADER / NAV ========= -->
+  <header class="header" id="top">
+    <nav class="nav container">
+      <div class="nav-logo" data-i18n="nav.name">神谷 聡</div>
+      <ul class="nav-links">
+        <li><a href="#about" data-i18n="nav.about">About</a></li>
+        <li><a href="#career" data-i18n="nav.career">Career</a></li>
+        <li><a href="#publications" data-i18n="nav.publications">Publications</a></li>
+        <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+      <button class="lang-btn" id="langToggle" aria-label="Switch language">
+        <span id="langLabel">EN</span>
+      </button>
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">
+        <i class="fas fa-bars"></i>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ========= HERO SECTION ========= -->
+  <section class="hero" id="about">
+    <div class="hero-bg-glow"></div>
+    <div class="container hero-content">
+
+      <div class="hero-photo-wrap">
+        <div class="photo-ring"></div>
+        <img src="assets/profile.png" alt="Profile photo" class="hero-photo" id="profilePhoto" onerror="this.src='assets/profile_avatar.jpeg'" />
+      </div>
+
+      <div class="hero-text">
+        <p class="hero-greeting" data-i18n="hero.greeting">Hi, I'm</p>
+        <h1 class="hero-name" data-i18n="hero.name">神谷 聡</h1>
+        <p class="hero-title" data-i18n="hero.title">Researcher &amp; Engineer</p>
+        <p class="hero-affil" data-i18n="hero.affil">
+          Some University / Company &nbsp;·&nbsp; Tokyo, Japan
+        </p>
+        <p class="hero-bio" data-i18n="hero.bio">
+          I work on machine learning, natural language processing, and software engineering.
+          Passionate about turning research ideas into practical systems.
+        </p>
+
+        <!-- Social Links -->
+        <div class="social-links">
+          <a href="https://github.com/Satoshi628" target="_blank" rel="noopener" class="social-btn github" aria-label="GitHub">
+            <i class="fab fa-github"></i>
+            <span>GitHub</span>
+          </a>
+          <a href="mailto:sakanakunn0620@gmail.com" class="social-btn email" aria-label="Email">
+            <i class="fas fa-envelope"></i>
+            <span>Email</span>
+          </a>
+          <a href="https://scholar.google.com/citations?user=Lz1kYn0AAAAJ" target="_blank" rel="noopener" class="social-btn scholar" aria-label="Google Scholar">
+            <i class="fas fa-graduation-cap"></i>
+            <span>Scholar</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========= SKILLS / TAGS ========= -->
+  <section class="skills-strip">
+    <div class="container">
+      <div class="skill-tags">
+        <span class="tag">Machine Learning</span>
+        <span class="tag">NLP</span>
+        <span class="tag">Python</span>
+        <span class="tag">PyTorch</span>
+        <span class="tag">FastAPI</span>
+        <span class="tag">Azure</span>
+        <span class="tag">Docker</span>
+        <span class="tag">Research</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========= CAREER SECTION ========= -->
+  <section class="section" id="career">
+    <div class="container">
+      <h2 class="section-title" data-i18n="career.title">Career &amp; Education</h2>
+      <p class="section-sub" data-i18n="career.sub">My professional journey</p>
+
+      <div class="timeline">
+
+        <!-- Career Item 1 -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content card">
+            <div class="timeline-meta">
+              <span class="timeline-period" data-i18n="career.job1.period">2023 – Present</span>
+              <span class="badge" data-i18n="career.job1.type">Work</span>
+            </div>
+            <h3 data-i18n="career.job1.title">Software Engineer / Researcher</h3>
+            <p class="timeline-org" data-i18n="career.job1.org">Some Company, Tokyo</p>
+            <p class="timeline-desc" data-i18n="career.job1.desc">
+              Developing ML-powered products; leading NLP research initiatives.
+            </p>
+          </div>
+        </div>
+
+        <!-- Career Item 2 -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content card">
+            <div class="timeline-meta">
+              <span class="timeline-period" data-i18n="career.job2.period">2021 – 2023</span>
+              <span class="badge edu" data-i18n="career.job2.type">Education</span>
+            </div>
+            <h3 data-i18n="career.job2.title">M.S. in Computer Science</h3>
+            <p class="timeline-org" data-i18n="career.job2.org">Some University, Tokyo</p>
+            <p class="timeline-desc" data-i18n="career.job2.desc">
+              Thesis: "Large Language Models for Low-Resource Languages". GPA 3.9/4.0.
+            </p>
+          </div>
+        </div>
+
+        <!-- Career Item 3 -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content card">
+            <div class="timeline-meta">
+              <span class="timeline-period" data-i18n="career.job3.period">2017 – 2021</span>
+              <span class="badge edu" data-i18n="career.job3.type">Education</span>
+            </div>
+            <h3 data-i18n="career.job3.title">B.Eng. in Information Engineering</h3>
+            <p class="timeline-org" data-i18n="career.job3.org">Some University, Japan</p>
+            <p class="timeline-desc" data-i18n="career.job3.desc">
+              Graduated top of the class. Undergraduate research in speech recognition.
+            </p>
+          </div>
+        </div>
+
+      </div><!-- /timeline -->
+    </div>
+  </section>
+
+  <!-- ========= PUBLICATIONS SECTION ========= -->
+  <section class="section section-alt" id="publications">
+    <div class="container">
+      <h2 class="section-title" data-i18n="pub.title">Publications</h2>
+      <p class="section-sub" data-i18n="pub.sub">Peer-reviewed papers &amp; technical reports</p>
+
+      <!-- カテゴリタブ -->
+      <div class="pub-tabs">
+        <button class="pub-tab" data-category="international" data-i18n="pub.tab.intl">
+          International Conference
+        </button>
+        <button class="pub-tab" data-category="domestic" data-i18n="pub.tab.domestic">
+          Domestic Conference
+        </button>
+      </div>
+
+      <!-- 動的描画エリア (bib_parser.js が描画) -->
+      <div class="pub-list" id="pub-list"></div>
+
+    </div>
+  </section>
+
+  <!-- ========= CONTACT SECTION ========= -->
+  <section class="section" id="contact">
+    <div class="container contact-wrap">
+      <h2 class="section-title" data-i18n="contact.title">Contact</h2>
+      <p class="section-sub" data-i18n="contact.sub">Feel free to reach out!</p>
+
+      <div class="contact-cards">
+        <a href="mailto:sakanakunn0620@gmail.com" class="contact-card card">
+          <i class="fas fa-envelope contact-icon"></i>
+          <span class="contact-label" data-i18n="contact.email">Email</span>
+          <span class="contact-val">sakanakunn0620@gmail.com</span>
+        </a>
+        <a href="https://github.com/Satoshi628" target="_blank" rel="noopener" class="contact-card card">
+          <i class="fab fa-github contact-icon"></i>
+          <span class="contact-label" data-i18n="contact.github">GitHub</span>
+          <span class="contact-val">@Satoshi628</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========= FOOTER ========= -->
+  <footer class="footer">
+    <div class="container">
+      <p data-i18n="footer.copy">© 2025 神谷 聡. All rights reserved.</p>
+      <a href="#top" class="back-top" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+      </a>
+    </div>
+  </footer>
+
+  <script src="publications_data.js"></script>
+  <script src="bib_parser.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
